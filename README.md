@@ -14,6 +14,8 @@ An interactive Unity clock application designed for classroom smart boards to he
 | :---: | :---: |
 | ![A.M. Mode](https://github.com/user-attachments/assets/65450fa7-d8f7-429f-8f1d-128271970a90) | ![P.M. Mode](https://github.com/user-attachments/assets/3281bcbb-7baa-4656-a4bd-74f238c90501) |
 
+https://github.com/user-attachments/assets/3bc757da-ae4d-45f3-a899-126b6eedad99
+
 ---
 
 ## ✨ Key Features
